@@ -1,0 +1,1 @@
+In this section you can find an high level description of how this planet implements its own **AI** and how it dialogues with the **Orchestrator** and the **Explorers**
