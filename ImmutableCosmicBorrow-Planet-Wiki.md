@@ -1,4 +1,4 @@
-# Welcome to ImmutableCosmicBorrow's planet!
+# Welcome to ImmutableCosmicBorrow Planet Wiki!
 This is our contribution for the Advanced Programming course (AY 2025/2026) at University of Trento.
 For the full context and course details, please refer to the [common organization repository](https://github.com/unitn-ap-2025).
 
