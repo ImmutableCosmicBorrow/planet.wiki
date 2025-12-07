@@ -8,4 +8,4 @@ The interaction between the planet and Explorers is regulated by the common prot
 * `GenerateResourceRequest` : sends the requested resource if the Planet AI decides to fulfil the request and the `EnergyCell` is full, otherwise sends None
 * `ComplexResourceRequest` : sends the requested complex resource if the Planet AI decides to fulfil the request and the `EnergyCell` is full, otherwise sends back an error with a String and the two basic resources sent by the explorer.
 
-The behavior of `GenerateResourceRequest` and `CombineResourceRequest` depend on the configuration of the Planet AI, for more informations refer to [Ai Overview](https://github.com/ImmutableCosmicBorrow/planet/wiki/AI-Overview)
+The behavior of `GenerateResourceRequest` and `CombineResourceRequest` depend on the configuration of the Planet AI, for more informations refer to [AI Overview](https://github.com/ImmutableCosmicBorrow/planet/wiki/AI-Overview)
