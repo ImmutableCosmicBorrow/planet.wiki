@@ -1,6 +1,6 @@
 The interaction between the planet and Explorers is regulated by the common protocol. The Explorers' messages are handled by the planet as follows:
 
-**Note**: The code can be found inside the `explorer`.
+**Note**: The code can be found inside the `explorer` module.
 
 * `SupportedResourceRequest`: sends the list of supported resources to generate, which is of type `HashSet<BasicResourceType>`. The list contains only one resource, since our Planet is of type C
 * `SupportedCombinationRequest` : sends the list of supported resources to combine, which is of type `HashSet<ComplexResourceType>`
