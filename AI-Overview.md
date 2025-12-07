@@ -1,8 +1,8 @@
 Our AI has two working modalities: 
-* one that keeps track of the events that occur in the galaxy, and manages EnergyCells in the most convenient way
-* one that is randomic
+* **Adaptive Mode**, that keeps track of the events that occur in the galaxy, and manages EnergyCells in the most convenient way
+* **Random Mode**, that (as the name suggests) is randomic
 
-Both use three coefficients, rocket_gen_coeff, basic_gen_coeff and complex_gen_coeff, to adjust the AI behavior to the user's needs. 
+Both use three coefficients, `rocket_gen_coeff`, `basic_gen_coeff` and `complex_gen_coeff`, to adjust the AI behavior to the user's needs. 
 The user can choose among the modalities and determine the coefficients values when creating the planet AI, respectively passing the desired value to the parameter random_mode and to the three coefficients. 
 
 <img width="529" height="365" alt="AI Constructor" src="https://github.com/user-attachments/assets/21b0c0c1-39dd-4c36-a00c-8374b435c019"/>
