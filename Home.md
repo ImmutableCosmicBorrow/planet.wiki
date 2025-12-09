@@ -2,7 +2,7 @@
 This is our contribution for the Advanced Programming course (AY 2025/2026) at University of Trento.
 For the full context and course details, please refer to the [common organization repository](https://github.com/unitn-ap-2025).
 
-For customer care, take a look at out [discord channel](https://discord.gg/kUVam9MXjg).
+For customer care, take a look at our [discord channel](https://discord.gg/kUVam9MXjg).
 
 ## The Planet
 Our planet serves as a sanctuary where explorers can safely rest and focus on crafting complex resources. We provide a robust environment featuring:
