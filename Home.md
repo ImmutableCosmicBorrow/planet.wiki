@@ -7,8 +7,8 @@ For customer care, take a look at our [discord channel](https://discord.gg/kUVam
 ## The Planet
 Our planet serves as a sanctuary where explorers can safely rest and focus on crafting complex resources. We provide a robust environment featuring:
 - **Rocket Crafting**: Build rockets to successfully evade incoming Asteroids.
-- **Infinite Carbon**: Generate unlimited quantities of Carbon, the fundamental building block for advanced resources.
-- **Unrestricted Combination**: We support the crafting of every possible resource combination.
+- **Infinite Hydrogen**: Generate unlimited quantities of Hydrogen, a crucial resource for a diverse and dynamic galaxy.
+- **Unrestricted Combination**: We support the crafting of every possible complex resource .
 
 ## Smart Power Management
 A core feature of our project is the implementation of an intelligent power regulation system.
